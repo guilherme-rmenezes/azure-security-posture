@@ -14,6 +14,30 @@ flowchart LR
   AL --> AT[Alertas com envio por email]
 ```
 
+## Problema
+
+Em muitas empresas, os recursos do Azure crescem sem uma visão única do risco: um storage fica público, uma porta de administração fica aberta, uma identidade ganha mais permissão do que precisa. Qualquer um desses pontos pode virar vazamento de dados, indisponibilidade ou custo com incidente, e normalmente ninguém percebe na hora da mudança.
+
+O objetivo aqui é ter detecção, aviso e bloqueio dessas falhas, com tudo descrito em código.
+
+## Por que esses controles
+
+- **Blob anônimo:** expõe dados para qualquer pessoa com o endereço, sem precisar de credencial.
+- **SSH e RDP abertos:** são alvos constantes de força bruta e uma entrada comum para invasão.
+- **Key Vault sem purge protection:** quem tiver permissão consegue apagar segredos e chaves de forma definitiva.
+- **Owner desnecessário:** se a identidade for comprometida, o atacante controla o grupo inteiro e ainda libera acesso para outros.
+
+## Por que cada serviço
+
+| Serviço | Para que foi usado |
+|---|---|
+| Terraform | Ambiente reproduzível e correção revisável antes de aplicar |
+| Azure Policy | Medir conformidade (Audit) e depois bloquear (Deny) |
+| Defender for Cloud (Foundational CSPM) | Recomendações de postura sem custo |
+| Workbook com Resource Graph | Uma única tela com o estado dos recursos |
+| Alertas de Activity Log | Aviso quando NSG ou storage são alterados |
+| Log Analytics | Guardar o Activity Log para investigação |
+
 ## O que foi montado
 
 | Falha (antes) | Como é detectada | Correção (depois) | MCSB |
@@ -56,6 +80,8 @@ Os demais prints estão em [prints](prints) e as saídas do terminal em [evidenc
 
 - A policy de portas olha `destinationPortRange` com 22, 3389 ou `*`. Listas (`destinationPortRanges`) e faixas como `20-30` não são cobertas.
 - A detecção do Owner é manual, pela revisão do IAM.
+- O alerta dispara em qualquer alteração de NSG ou storage, não apenas nas inseguras.
+- O workbook consulta o Azure Resource Graph. O Log Analytics guarda o Activity Log, mas não alimenta o painel.
 - O state fica local.
 
 ## Como executar
