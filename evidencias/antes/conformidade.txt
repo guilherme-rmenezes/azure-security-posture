@@ -1,0 +1,12 @@
+Conformidade antes da correcao - 24/12/2026 10:33
+
+## Policy (iniciativa baseline-postura)
+Politica      Estado
+------------  ------------
+https         Compliant
+blob_publico  NonCompliant
+portas        NonCompliant
+kv_purge      NonCompliant
+
+## Recomendacoes do Defender
+total 0

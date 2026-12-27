@@ -1,0 +1,26 @@
+Alertas de Activity Log disparados (horario UTC)
+
+2026-12-23T15:22:20.2985519Z	alerta-mudanca-nsg
+2026-12-23T15:22:20.2985886Z	alerta-mudanca-storage
+2026-12-23T15:22:20.3084699Z	alerta-mudanca-nsg
+2026-12-23T15:22:20.3085619Z	alerta-mudanca-nsg
+2026-12-23T15:22:20.3091137Z	alerta-mudanca-storage
+2026-12-23T15:22:20.8602474Z	alerta-mudanca-storage
+2026-12-25T14:17:19.571614Z	alerta-mudanca-nsg
+2026-12-25T14:17:19.6081146Z	alerta-mudanca-nsg
+2026-12-25T14:17:19.6243641Z	alerta-mudanca-nsg
+2026-12-25T14:17:19.729864Z	alerta-mudanca-storage
+2026-12-25T14:17:19.7407423Z	alerta-mudanca-regra
+2026-12-25T14:17:19.7415403Z	alerta-mudanca-storage
+2026-12-25T14:17:19.7451242Z	alerta-mudanca-nsg
+2026-12-25T14:17:19.781272Z	alerta-mudanca-regra
+2026-12-25T14:17:19.8358413Z	alerta-mudanca-regra
+2026-12-25T14:22:19.0986778Z	alerta-mudanca-regra
+2026-12-25T14:22:19.2794439Z	alerta-mudanca-regra
+2026-12-25T14:22:19.4365856Z	alerta-mudanca-regra
+2026-12-25T14:22:19.4365859Z	alerta-mudanca-regra
+2026-12-25T14:22:19.4374047Z	alerta-mudanca-nsg
+2026-12-25T14:22:20.2270259Z	alerta-mudanca-storage
+2026-12-25T14:22:20.3812644Z	alerta-mudanca-storage
+2026-12-25T14:27:20.4206723Z	alerta-mudanca-nsg
+2026-12-25T14:27:21.0964489Z	alerta-mudanca-storage

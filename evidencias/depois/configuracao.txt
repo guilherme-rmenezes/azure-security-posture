@@ -1,0 +1,14 @@
+Estado depois da correcao - 25/12/2026 11:17
+
+Storage, acesso anonimo: false
+NSG, regras personalizadas: 0
+Key Vault, purge protection: true
+Papel da identidade: Reader
+
+## Teste de bloqueio: criar regra SSH aberta
+ERROR: (RequestDisallowedByPolicy) Resource 'teste-ssh-aberto' was disallowed by policy. P
+
+## Teste de bloqueio: religar acesso anonimo no storage
+ERROR: (RequestDisallowedByPolicy) Resource 'stpostureee40d8' was disallowed by policy. Po
+
+Conferencia final - regras: 0, acesso anonimo: false

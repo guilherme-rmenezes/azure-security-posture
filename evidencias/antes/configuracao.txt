@@ -1,0 +1,24 @@
+Estado antes da correcao - 23/12/2026 12:32
+
+## Storage
+Nome             AcessoAnonimo    Tls
+---------------  ---------------  ------
+stpostureee40d8  True             TLS1_2
+
+## Regras do NSG
+Regra               Acesso    Origem    Porta
+------------------  --------  --------  -------
+allow-ssh-internet  Allow     *         22
+allow-rdp-internet  Allow     *         3389
+
+## Key Vault
+Nome               SoftDeleteDias
+-----------------  ----------------
+kv-posture-ee40d8  7
+
+## Papeis no grupo
+Papel    Tipo
+-------  ----------------
+Owner    ServicePrincipal
+
+Obs: no Key Vault, a coluna de purge protection nao aparece porque a opcao esta desativada (valor vazio).
